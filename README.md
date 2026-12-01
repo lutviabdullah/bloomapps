@@ -10,5 +10,3 @@ Interactive mobile prototype for **BloomWell**, a mindful care and eco-habit com
 - **Cozy Booking**: Companion, date, time, and format selection with a notched ticket preview and active bookings list.
 - **Sweet Reflections (Journal)**: Interactive 7-day Mood Bloom chart, mood-sticker scrapbook composer with prompt chips, favorites, and filters.
 - **Day / Cozy Night Mode** & **Fullscreen / Phone Bezel** toggle with `localStorage` persistence.
-
-- 
